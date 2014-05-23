@@ -1,1 +1,1 @@
-- [http://52weeksofux.com/](http://52weeksofux.com/)
+- [52weeksofux.com](http://52weeksofux.com/)
