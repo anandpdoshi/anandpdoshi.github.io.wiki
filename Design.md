@@ -1,2 +1,3 @@
 - [52weeksofux.com](http://52weeksofux.com/)
-- [Web Field Manual](http://webfieldmanual.com/)
+- [WebFieldManual.com](http://webfieldmanual.com/)
+- [PracticalTypography.com](http://practicaltypography.com/)
