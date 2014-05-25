@@ -1,3 +1,4 @@
 - [52weeksofux.com](http://52weeksofux.com/)
 - [WebFieldManual.com](http://webfieldmanual.com/)
 - [PracticalTypography.com](http://practicaltypography.com/)
+- [Stock photos that don’t suck](https://medium.com/design-ux/62ae4bcbe01b)
