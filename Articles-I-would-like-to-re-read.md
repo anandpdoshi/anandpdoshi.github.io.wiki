@@ -1,1 +1,2 @@
 - [7 Reasons Why You Will Never Do Anything Amazing With Your Life](https://medium.com/life-learning/2a1841f1335d)
+- [Move over 37s here is the real hipster office](https://medium.com/@dahul/inside-medium-94931f66eebd)
