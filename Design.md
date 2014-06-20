@@ -4,3 +4,4 @@
 - [Stock photos that don’t suck](https://medium.com/design-ux/62ae4bcbe01b)
 - [12 Amazing Sites With Breathtaking Free Stock Photos](http://bootstrapbay.com/blog/free-stock-photos/)
 - [The Makings of a Great Logo](https://bold.pixelapse.com/minming/the-makings-of-a-great-logo)
+- [Web Design Inspirations/Ideas](http://www.calltoidea.com/)
