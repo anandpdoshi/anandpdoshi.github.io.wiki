@@ -1,3 +1,4 @@
 - [Paul Bakaus](http://paulbakaus.com/)
 - [Mike Johnston](http://mikejohnstn.com/)
 - [Morgan Phillips](http://www.linux-poetry.com/). [She learns Linux by writing poetry](http://www.linux.com/news/featured-blogs/200-libby-clark/777473-linux-poetry-explains-the-kernel-line-by-line).
+- [GMB Akash - Photojournalist](http://gmbakash.wordpress.com/)
