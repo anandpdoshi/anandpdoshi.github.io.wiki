@@ -1,1 +1,2 @@
 - [Colour Palletes](http://pltts.me/)
+- [DN: Discussion about Colour Palletes](https://news.layervault.com/stories/27684-ask-dn-how-do-you-createfind-beautiful-new-colour-schemes-to-use-)
