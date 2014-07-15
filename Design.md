@@ -6,3 +6,4 @@
 - [The Makings of a Great Logo](https://bold.pixelapse.com/minming/the-makings-of-a-great-logo)
 - [Web Design Inspirations/Ideas](http://www.calltoidea.com/)
 - [Stock Videos](http://mazwai.com/)
+- [Design Podcasts](https://news.layervault.com/stories/28400-a-list-of-highly-recommended-design-podcasts)
