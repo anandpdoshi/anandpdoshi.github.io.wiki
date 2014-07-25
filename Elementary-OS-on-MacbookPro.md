@@ -1,4 +1,4 @@
-- Boot Brightness and Backlight  
+- Boot: Brightness and Keyboard Backlight  
   Add this to `/etc/rc.local`
 
   ```
