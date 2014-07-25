@@ -10,8 +10,6 @@
   ```
   $ sudo apt-get install ttf-mscorefonts-installer
   $ cd /etc/fonts/conf.d
-  $ sudo rm 10-hinting-slight.conf
-  $ sudo ln -s ../conf.avail/10-hinting-full.conf .
   $ sudo ln -s ../conf.avail/10-sub-pixel-rgb.conf .
   $ sudo dpkg-reconfigure fontconfig
   ```
