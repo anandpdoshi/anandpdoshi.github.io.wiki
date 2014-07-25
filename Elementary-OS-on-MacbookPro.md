@@ -13,3 +13,4 @@
   $ sudo ln -s ../conf.avail/10-sub-pixel-rgb.conf .
   $ sudo dpkg-reconfigure fontconfig
   ```
+- Switch off Earphone jack's red light: `amixer set IEC958 off`
