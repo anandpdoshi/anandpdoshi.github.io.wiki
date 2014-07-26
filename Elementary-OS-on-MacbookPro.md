@@ -17,6 +17,4 @@
 
 - dnsmasq
 
-  - [https://gist.github.com/vitalk/9893205](https://gist.github.com/vitalk/9893205) - edit /etc/dnsmasq.conf
-  - [http://serverfault.com/questions/136332/setting-up-dnsmasq-for-a-local-network](http://serverfault.com/questions/136332/setting-up-dnsmasq-for-a-local-network)
-  - [http://askubuntu.com/questions/191226/dnsmasq-failed-to-create-listening-socket-for-port-53-address-already-in-use](http://askubuntu.com/questions/191226/dnsmasq-failed-to-create-listening-socket-for-port-53-address-already-in-use)
+  - [http://www.addlime.com/blog/web-development/setting-up-a-tld/](http://www.addlime.com/blog/web-development/setting-up-a-tld/)
