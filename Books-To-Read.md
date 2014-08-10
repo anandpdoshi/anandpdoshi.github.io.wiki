@@ -3,4 +3,4 @@
   - [The Art of Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
   - [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
   - [Ops School](https://ops-school.readthedocs.org/en/latest/)
-- [http://sivers.org/book]
+- [http://sivers.org/book](http://sivers.org/book)
