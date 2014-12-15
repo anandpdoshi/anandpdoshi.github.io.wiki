@@ -8,3 +8,4 @@
 - [Stock Videos](http://mazwai.com/)
 - [Design Podcasts](https://news.layervault.com/stories/28400-a-list-of-highly-recommended-design-podcasts)
 - [Teach Yourself Graphic Design](http://design.tutsplus.com/articles/teach-yourself-graphic-design-a-self-study-course-outline--psd-3520)
+- [Standford Design School Methods](http://dschool.stanford.edu/use-our-methods/)
