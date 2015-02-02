@@ -4,3 +4,4 @@
   - [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
   - [Ops School](https://ops-school.readthedocs.org/en/latest/)
 - [http://sivers.org/book](http://sivers.org/book)
+- [http://jasonsantamaria.com/reading/](http://jasonsantamaria.com/reading/)
