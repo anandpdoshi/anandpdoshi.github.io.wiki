@@ -1,0 +1,1 @@
+- [Tab Grenade](https://addons.mozilla.org/en-US/firefox/addon/tab-grenade/)
