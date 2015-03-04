@@ -1,2 +1,3 @@
 - [dnsmasq](http://passingcuriosity.com/2013/dnsmasq-dev-osx/)
 - [mariadb](mariadb)
+- [Firefox Addons](Firefox-Addons)
